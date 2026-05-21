@@ -1,0 +1,37 @@
+{
+  "features": [
+    "Age",
+    "Sleep Duration",
+    "Quality of Sleep",
+    "Physical Activity Level",
+    "Stress Level",
+    "BMI Category",
+    "Heart Rate",
+    "Daily Steps"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "n_clusters": 6,
+  "accuracy_lr": 0.88,
+  "cv_mean_lr": 0.7479,
+  "best_silhouette": 0.5508,
+  "recommendations": {
+    "Low": [
+      "Pertahankan gaya hidup sehat!",
+      "Olahraga rutin 30 menit/hari"
+    ],
+    "Medium": [
+      "Kurangi stres",
+      "Perbaiki pola tidur minimal 7 jam",
+      "Tambah aktivitas fisik"
+    ],
+    "High": [
+      "Segera konsultasi dokter",
+      "Kurangi jam kerja berlebih",
+      "Prioritaskan kesehatan mental"
+    ]
+  }
+}

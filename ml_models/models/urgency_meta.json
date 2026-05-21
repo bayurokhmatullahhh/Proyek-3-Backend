@@ -1,0 +1,17 @@
+{
+  "features": [
+    "pain_level",
+    "age",
+    "duration_days",
+    "has_comorbidity",
+    "disease_probability",
+    "symptom_severity_score"
+  ],
+  "classes": [
+    "Urgent",
+    "Semi",
+    "Normal"
+  ],
+  "accuracy": 0.7317,
+  "cv_mean": 0.7547
+}

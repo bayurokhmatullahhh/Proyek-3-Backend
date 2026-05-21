@@ -1,0 +1,23 @@
+{
+  "Normal": {
+    "label": "Antrian Normal",
+    "description": "Kondisi Anda stabil. Anda dapat menunggu antrian reguler.",
+    "emoji": "🟩",
+    "color": "#34C759",
+    "action": "Monitor kondisi dan istirahat"
+  },
+  "Semi": {
+    "label": "Perlu Perhatian",
+    "description": "Disarankan untuk segera konsultasi ke dokter.",
+    "emoji": "🟨",
+    "color": "#FFCC00",
+    "action": "Segera periksa ke klinik"
+  },
+  "Urgent": {
+    "label": "Darurat",
+    "description": "Kondisi serius, butuh penanganan segera.",
+    "emoji": "🟥",
+    "color": "#FF3B30",
+    "action": "Segera ke IGD"
+  }
+}
